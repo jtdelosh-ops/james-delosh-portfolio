@@ -2,7 +2,7 @@ export const experience = [
   { company: 'Remote', context: 'remote.com', role: 'Solutions Architect, Embedded Partnerships', dates: '2026 – Present', bullets: [
     'Built a test harness for Remote’s embedded SDK to validate Global Payroll onboarding. Identified two onboarding blockers and verified the end-to-end workflow after Engineering fixed them.',
     'Shape integration architecture through discovery and design discussions spanning APIs, OAuth, webhooks, SDKs, and embedded experiences.',
-    'Guide external engineering teams through the integration lifecycle with architecture advice, troubleshooting, and technical validation.'
+    'Guide partner engineering teams through implementation, troubleshooting integration issues and validating behavior.'
   ]},
   { company: 'RangeForce', context: 'Acquired by Cyberbit', role: 'Solutions Engineer', dates: 'June 2024 – October 2025', bullets: [
     'Drove US pre-sales engagements through technical discovery, product demonstrations, and solution validation.',
@@ -15,7 +15,7 @@ export const experience = [
     'Troubleshot deployments and translated field feedback and technical requirements to Product teams.'
   ]},
   { company: 'Hunters', role: 'Senior Sales Engineer', dates: 'September 2021 – January 2023', bullets: [
-    'Guided enterprise accounts across the Mid-Atlantic through evaluations and PoCs, scoping security-data ingestion to balance coverage with a manageable evaluation.',
+    'Guided Mid-Atlantic enterprise accounts through technical evaluations, including PoCs, and defined which security data to ingest to balance coverage with evaluation effort.',
     'Coordinated customer, engineering, and detection teams to troubleshoot data pipelines and validate detections and alerts.',
     'Advocated for customers with Product and Engineering to improve onboarding and product usability.'
   ]},
@@ -26,8 +26,8 @@ export const experience = [
   ]},
   { company: 'Verodin', context: 'Acquired by FireEye / Mandiant; later acquired by Google', role: 'Sales Engineer', dates: 'December 2018 – April 2020', bullets: [
     'Owned the technical pre-sales cycle across the Mid-Atlantic and Public Sector, from discovery and demonstrations through controls-validation PoCs.',
-    'Scoped evaluations, selected attack content and use cases, and guided deployment and configuration.',
-    'Developed executive-level PoC readouts connecting technical results to security outcomes, control gaps, and business value.'
+    'Defined test use cases, identified relevant security controls, selected attack content, and guided customers through platform deployment and configuration.',
+    'Developed executive readouts connecting validation results to security outcomes, control gaps, and business value.'
   ]},
   { company: 'SAS Institute', role: 'Channel Pre-Sales Systems Engineer', dates: 'May 2018 – December 2018', bullets: [
     'Supported SAS Viya partner enablement through deployment guidance, competitive analysis, and evaluation of channel training materials.'
